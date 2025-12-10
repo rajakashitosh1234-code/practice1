@@ -1,0 +1,51 @@
+<!-- File: add-product.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Add Product - Pharmacy Management</title>
+  <link rel="stylesheet" href="styl.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><img src="assets/logo.png" alt="logo" class="logo" /><h1>PharmaSys</h1></div>
+      <nav class="nav">
+        <a href="index.html" class="nav-item">Dashboard</a>
+        <a href="products.html" class="nav-item">Products</a>
+        <a href="add-product.html" class="nav-item active">Add Product</a>
+        <a href="sales.html" class="nav-item">Sales</a>
+        <a href="customers.html" class="nav-item">Customers</a>
+      </nav>
+      <div class="sidebar-footer">v1.0</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar"><div class="search"><input placeholder="Search..." /></div><div class="user">Admin</div></header>
+
+      <section class="content">
+        <h2>Add New Product</h2>
+        <div class="panel">
+          <form class="form-grid">
+            <label>SKU<input type="text" name="sku" /></label>
+            <label>Name<input type="text" name="name" /></label>
+            <label>Category<input type="text" name="category" /></label>
+            <label>Manufacturer<input type="text" name="manufacturer" /></label>
+            <label>Price (Rs.)<input type="number" name="price" /></label>
+            <label>Stock Quantity<input type="number" name="stock" /></label>
+            <label>Expiry Date<input type="date" name="expiry" /></label>
+            <label class="full">Description<textarea name="description"></textarea></label>
+            <div class="form-actions full">
+              <button class="btn" type="submit">Save Product</button>
+              <a class="btn ghost" href="products.html">Cancel</a>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <footer class="footer">© 2025 PharmaSys</footer>
+    </main>
+  </div>
+</body>
+</html>

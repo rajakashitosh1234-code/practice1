@@ -1,0 +1,57 @@
+<!-- File: products.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Products - Pharmacy Management</title>
+  <link rel="stylesheet" href="styl.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- reuse the sidebar by copying same markup as index.html -->
+    <aside class="sidebar">
+      <div class="brand"><img src="assets/logo.png" alt="logo" class="logo" /><h1>PharmaSys</h1></div>
+      <nav class="nav">
+        <a href="index.html" class="nav-item">Dashboard</a>
+        <a href="products.html" class="nav-item active">Products</a>
+        <a href="add-product.html" class="nav-item">Add Product</a>
+        <a href="sales.html" class="nav-item">Sales</a>
+        <a href="customers.html" class="nav-item">Customers</a>
+      </nav>
+      <div class="sidebar-footer">v1.0</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="search"><input placeholder="Search products, invoices..." /></div>
+        <div class="user">Admin</div>
+      </header>
+
+      <section class="content">
+        <h2>Products</h2>
+
+        <div class="panel">
+          <div class="panel-actions">
+            <a class="btn" href="add-product.html">+ Add Product</a>
+            <input class="small-search" placeholder="Search by name or SKU" />
+          </div>
+
+          <table class="table">
+            <thead>
+              <tr><th>SKU</th><th>Name</th><th>Category</th><th>Price</th><th>Stock</th><th>Actions</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>P001</td><td>Paracetamol 500mg</td><td>Analgesic</td><td>Rs. 50</td><td>120</td><td><a class="link">Edit</a> | <a class="link danger">Delete</a></td></tr>
+              <tr><td>P002</td><td>Amoxicillin 250mg</td><td>Antibiotic</td><td>Rs. 200</td><td>30</td><td><a class="link">Edit</a> | <a class="link danger">Delete</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+      </section>
+
+      <footer class="footer">© 2025 PharmaSys</footer>
+    </main>
+  </div>
+</body>
+</html>
